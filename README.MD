@@ -12,7 +12,9 @@ Use a Roland Fantom-X as a USB MIDI input and output in macOS music apps. The pl
 | Intel | Built for macOS 10.15 Catalina and later |
 | Apple silicon | Built for macOS 11 Big Sur and later |
 
-The Fantom-XR has been tested on Apple silicon running macOS 26. The keyboard models share the USB ID used by Roland's original driver. Native Intel, earlier macOS versions and the keyboard models still need hardware testing.
+## Confirmed compatibility
+
+I have tested this successfully on macOS 26.6.2. Other users have also reported success on macOS 15.8.4 and 26.6.3. Compatibility reports are welcomed!
 
 ## Install the release
 
